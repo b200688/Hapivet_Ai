@@ -1,0 +1,44 @@
+1} Problem Statement:-
+
+The Pet Symptom Voice Analyzer is a machine learning project that allows users to speak their pet’s symptoms and get an automated prediction of possible conditions. The system leverages speech recognition to convert voice into text, then uses a trained Logistic Regression model to match the symptoms with a pet health dataset.
+
+Features
+
+ Real-time voice input via Gradio (browser-based microphone recording).
+
+ Speech-to-text conversion using Google Speech Recognition.
+
+ Symptom matching against the Pet Health Symptoms Dataset.
+
+ Predictive analysis: automatically suggests the likely condition.
+
+ Machine learning pipeline: TF-IDF vectorizer + Logistic Regression classifier.
+
+
+2]
+ Technologies Used:-
+    
+   Programming Language:-	Python 3.7+
+    Machine Learning	scikit-learn (Logistic Regression, TF-IDF Vectorizer)
+   Speech Recognition	SpeechRecognition (Google Speech API)
+
+3]
+  Team Name:-
+     Team-Ash
+     
+    
+Example Usage
+
+Input (Voice):
+
+“My dog is vomiting and refusing to eat.”
+
+Output:
+
+🗣️ Recognized Text:
+My dog is vomiting and refusing to eat.
+
+💡 Predicted Condition:
+Gastrointestinal Issue
+
+Team Name:-
